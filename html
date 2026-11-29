@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Alex Morgan, designer and front-end developer.">
+  <title>Alex Morgan | Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="header">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="logo" href="#main-content" aria-label="Alex Morgan — home">Alex Morgan</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        Menu
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="intro" aria-labelledby="intro-title">
+      <p class="label">Hello, I'm Alex</p>
+      <h1 id="intro-title">Designer &amp; developer based in London.</h1>
+      <p class="intro-text">I create simple, useful websites and digital products.</p>
+      <a class="button" href="#work">View my work <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <p class="label">About</p>
+      <h2 id="about-title">About me</h2>
+      <p class="about-text">I'm a designer and front-end developer who enjoys turning ideas into clear, thoughtful experiences.</p>
+    </section>
+
+    <section class="work" id="work" aria-labelledby="work-title">
+      <p class="label">Selected work</p>
+      <h2 id="work-title">Projects</h2>
+
+      <div class="projects">
+        <article class="project">
+          <img src="assets/orbit.svg" alt="Blue Orbit Banking app interface with a balance chart">
+          <h2>Orbit Banking</h2>
+          <p>Website · Development · 2026</p>
+        </article>
+
+        <article class="project">
+          <img src="assets/form.svg" alt="Orange and cream Form Studio brand poster">
+          <h2>Form Studio</h2>
+          <p>Branding · Design · 2025</p>
+        </article>
+
+        <article class="project">
+          <img src="assets/sora.svg" alt="Green Sora Journal cover displaying Ways of Seeing">
+          <h2>Sora Journal</h2>
+          <p>Editorial · Design · 2025</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <p class="label">Contact</p>
+      <h2 id="contact-title">Have a project in mind?</h2>
+      <a class="email" href="mailto:hello@example.com">hello@example.com</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Alex Morgan</p>
+    <a href="#main-content">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
